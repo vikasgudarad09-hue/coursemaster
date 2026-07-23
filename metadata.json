@@ -1,0 +1,6 @@
+{
+  "name": "Course Platform Prototype",
+  "description": "A UI prototype for a video course platform including a sales screen, course dashboard, and video player with lesson navigation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
